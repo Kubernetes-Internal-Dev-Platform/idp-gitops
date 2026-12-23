@@ -1,12 +1,13 @@
 {
   "service": "demo-fastapi-868940",
   "environment": "dev",
-  "deployment": "01a2a2c4-1cb3-747c-b7a1-53ee90e75882",
+  "deployment": "01a2a2cb-8282-745e-ae0b-0e47a112fe8d",
   "action": "deploy",
   "chart": "95d37f67b143f26421b7782549ee00ce80595b31",
   "values": {
     "env": {
-      "RUN": "0c9e2615"
+      "RUN": "7650c296",
+      "FAULT": "crash"
     },
     "gate": {
       "maxErrorRate": 0.01,
@@ -22,7 +23,7 @@
         50
       ]
     },
-    "release": "01a2a2c4-1cb3-747c-b7a1-53ee90e75882",
+    "release": "01a2a2cb-8282-745e-ae0b-0e47a112fe8d",
     "version": "2eb74868e87bc95fcf0218381d75fdd45e08053f",
     "hostname": "demo-fastapi-868940.dev.idp.localhost",
     "replicas": 1,
