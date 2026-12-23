@@ -1,0 +1,48 @@
+{
+  "service": "demo-fastapi-868940",
+  "environment": "dev",
+  "deployment": "01a2a27a-53b0-761d-b6ec-c47a419c8dd1",
+  "action": "deploy",
+  "chart": "d09f795e9af909baafc120644736e299daa49ce0",
+  "values": {
+    "env": {
+      "RELEASE": "1798022255.4649315"
+    },
+    "gate": {
+      "maxErrorRate": 0.01,
+      "maxP95Seconds": 0.5
+    },
+    "check": {
+      "path": "/hello/idp",
+      "expect": "200"
+    },
+    "image": "ghcr.io/kubernetes-internal-dev-platform/idp-demo-fastapi-868940@sha256:fbe4be70dc8fd6842cd1521ecfbfeab24d0b58650ce21157b864136acf460510",
+    "canary": {
+      "steps": [
+        50
+      ]
+    },
+    "release": "01a2a27a-53b0-761d-b6ec-c47a419c8dd1",
+    "version": "8dc14516548becb8210c7b92335b6a3005eb44ad",
+    "hostname": "demo-fastapi-868940.dev.idp.localhost",
+    "replicas": 1,
+    "strategy": "canary",
+    "workload": "web",
+    "resources": {
+      "limits": {
+        "memory": "192Mi"
+      },
+      "requests": {
+        "cpu": "50m",
+        "memory": "96Mi"
+      }
+    },
+    "autoscaling": {
+      "max": 4,
+      "min": 2,
+      "enabled": false,
+      "cpuPercent": 70
+    },
+    "deadlineSeconds": 60
+  }
+}
