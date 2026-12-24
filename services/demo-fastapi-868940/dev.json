@@ -2,12 +2,11 @@
   "service": "demo-fastapi-868940",
   "environment": "dev",
   "deployment": "01a2a967-b161-73a4-9bfe-fef406900352",
-  "action": "deploy",
-  "chart": "1eba0f58120a88180d1910a6634e45a9e9259d95",
+  "action": "rollback",
+  "chart": "abc7305683808c27c3b13c368b75ae808c716e15",
   "values": {
     "env": {
-      "RUN": "a98eed6f",
-      "FAULT": "errors"
+      "RUN": "dee2bc3e"
     },
     "gate": {
       "maxErrorRate": 0.01,
@@ -17,14 +16,14 @@
       "path": "/hello/idp",
       "expect": "200"
     },
-    "image": "ghcr.io/kubernetes-internal-dev-platform/idp-demo-fastapi-868940@sha256:b88d15208a47b2c0f348b90d2e577c44c5df0feb74af3ab626669b48e6af919e",
+    "image": "ghcr.io/kubernetes-internal-dev-platform/idp-demo-fastapi-868940@sha256:18be3cc45af65c8343a43fdbabb8e3f943101b8d6e99d8446e0bd4c65d092ce4",
     "canary": {
       "steps": [
         50
       ]
     },
-    "release": "01a2a967-b161-73a4-9bfe-fef406900352",
-    "version": "18128f270291ca6da527844c39b1372327697e6c",
+    "release": "01a2a912-fd2b-7551-bad3-eed064b3771e",
+    "version": "2eb74868e87bc95fcf0218381d75fdd45e08053f",
     "hostname": "demo-fastapi-868940.dev.idp.localhost",
     "replicas": 1,
     "strategy": "canary",
