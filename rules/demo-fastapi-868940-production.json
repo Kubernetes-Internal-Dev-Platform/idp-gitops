@@ -138,7 +138,7 @@
           },
           {
             "alert": "ErrorBudgetBurn",
-            "expr": "slo:error_ratio:rate6h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.03 and slo:error_ratio:rate30m{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.03 and slo:bad:increase6h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} >= 5",
+            "expr": "slo:error_ratio:rate6h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.03 and slo:error_ratio:rate30m{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.03 and slo:bad:increase6h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} >= 5 unless slo:error_ratio:rate5m{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} <= 0.005",
             "labels": {
               "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
               "kind": "availability",
