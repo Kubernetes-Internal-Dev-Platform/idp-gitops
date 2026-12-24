@@ -1,0 +1,173 @@
+{
+  "apiVersion": "monitoring.coreos.com/v1",
+  "kind": "PrometheusRule",
+  "metadata": {
+    "name": "slo-demo-fastapi-868940-production",
+    "namespace": "monitoring"
+  },
+  "spec": {
+    "groups": [
+      {
+        "name": "slo-01a2a9b7-d32e-701b-8fab-d26243d549ef",
+        "interval": "30s",
+        "rules": [
+          {
+            "record": "slo:bad:increase5m",
+            "expr": "(sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\",envoy_response_code_class=\"5\"}[5m])) or 0 * sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[5m])))",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            }
+          },
+          {
+            "record": "slo:error_ratio:rate5m",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            },
+            "expr": "slo:bad:increase5m{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} / on () group_left () (sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[5m])) > 0)"
+          },
+          {
+            "record": "slo:bad:increase30m",
+            "expr": "(sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\",envoy_response_code_class=\"5\"}[30m])) or 0 * sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[30m])))",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            }
+          },
+          {
+            "record": "slo:error_ratio:rate30m",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            },
+            "expr": "slo:bad:increase30m{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} / on () group_left () (sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[30m])) > 0)"
+          },
+          {
+            "record": "slo:bad:increase1h",
+            "expr": "(sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\",envoy_response_code_class=\"5\"}[1h])) or 0 * sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[1h])))",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            }
+          },
+          {
+            "record": "slo:error_ratio:rate1h",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            },
+            "expr": "slo:bad:increase1h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} / on () group_left () (sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[1h])) > 0)"
+          },
+          {
+            "record": "slo:bad:increase6h",
+            "expr": "(sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\",envoy_response_code_class=\"5\"}[6h])) or 0 * sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[6h])))",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            }
+          },
+          {
+            "record": "slo:error_ratio:rate6h",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            },
+            "expr": "slo:bad:increase6h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} / on () group_left () (sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[6h])) > 0)"
+          },
+          {
+            "record": "slo:bad:increase3d",
+            "expr": "(sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\",envoy_response_code_class=\"5\"}[3d])) or 0 * sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[3d])))",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            }
+          },
+          {
+            "record": "slo:error_ratio:rate3d",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production"
+            },
+            "expr": "slo:bad:increase3d{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} / on () group_left () (sum(increase(envoy_cluster_upstream_rq_xx{envoy_cluster_name=~\"httproute/demo-fastapi-868940-production/.+\"}[3d])) > 0)"
+          },
+          {
+            "alert": "ErrorBudgetBurn",
+            "expr": "slo:error_ratio:rate1h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.072 and slo:error_ratio:rate5m{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.072 and slo:bad:increase1h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} >= 5",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production",
+              "burn": "fast"
+            },
+            "annotations": {
+              "summary": "So many requests failed in the last 1h that the error budget is used up 14.4 times too fast"
+            }
+          },
+          {
+            "alert": "ErrorBudgetBurn",
+            "expr": "slo:error_ratio:rate6h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.03 and slo:error_ratio:rate30m{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.03 and slo:bad:increase6h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} >= 5",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production",
+              "burn": "medium"
+            },
+            "annotations": {
+              "summary": "So many requests failed in the last 6h that the error budget is used up 6 times too fast"
+            }
+          },
+          {
+            "alert": "ErrorBudgetBurn",
+            "expr": "slo:error_ratio:rate3d{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.005 and slo:error_ratio:rate6h{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} > 0.005 and slo:bad:increase3d{slo=\"01a2a9b7-d32e-701b-8fab-d26243d549ef\"} >= 5",
+            "labels": {
+              "slo": "01a2a9b7-d32e-701b-8fab-d26243d549ef",
+              "kind": "availability",
+              "service": "demo-fastapi-868940",
+              "environment": "production",
+              "namespace": "demo-fastapi-868940-production",
+              "burn": "slow"
+            },
+            "annotations": {
+              "summary": "More requests failed over 3 days than the 99.5% objective allows"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
