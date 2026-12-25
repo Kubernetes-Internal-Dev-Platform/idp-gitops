@@ -1,0 +1,48 @@
+{
+  "service": "idp-e2e-api-y8ldqy",
+  "environment": "dev",
+  "deployment": "01a2ad8c-abaf-7170-a43c-dadba54fea23",
+  "action": "deploy",
+  "chart": "5f739e4ca3862d25447597455ffa995726d0fb8d",
+  "values": {
+    "env": {},
+    "gate": {
+      "maxErrorRate": 0.01,
+      "maxP95Seconds": 0.5
+    },
+    "check": {
+      "path": "/",
+      "expect": ""
+    },
+    "image": "ghcr.io/kubernetes-internal-dev-platform/idp-idp-e2e-api-y8ldqy@sha256:93bd2069a4116f39fb507800e38afe7314fa2f66b59c6354c991ddfee77937d5",
+    "canary": {
+      "steps": [
+        50
+      ]
+    },
+    "release": "01a2ad8c-abaf-7170-a43c-dadba54fea23",
+    "secrets": {},
+    "version": "bb82979a6fa91bff3a60cd9384c687ef23448241",
+    "hostname": "idp-e2e-api-y8ldqy.dev.idp.localhost",
+    "replicas": 1,
+    "strategy": "canary",
+    "workload": "web",
+    "resources": {
+      "limits": {
+        "memory": "192Mi"
+      },
+      "requests": {
+        "cpu": "50m",
+        "memory": "96Mi"
+      }
+    },
+    "autoscaling": {
+      "max": 4,
+      "min": 2,
+      "enabled": false,
+      "cpuPercent": 70
+    },
+    "deadlineSeconds": 120,
+    "previousSecrets": {}
+  }
+}
