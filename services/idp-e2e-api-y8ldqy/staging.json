@@ -1,12 +1,12 @@
 {
   "service": "idp-e2e-api-y8ldqy",
   "environment": "staging",
-  "deployment": "01a2ade2-7f3c-75fc-9edc-35abbe37473c",
-  "action": "rollback",
+  "deployment": "01a2adea-9544-7417-92c4-0886cf3a35c2",
+  "action": "deploy",
   "chart": "5f739e4ca3862d25447597455ffa995726d0fb8d",
   "values": {
     "env": {
-      "RUN": "1798213441697748400"
+      "RUN": "1798214161680921600"
     },
     "gate": {
       "maxErrorRate": 0.01,
@@ -23,7 +23,7 @@
         50
       ]
     },
-    "release": "01a2addf-998b-716a-8738-d6ba65bf84c1",
+    "release": "01a2adea-9544-7417-92c4-0886cf3a35c2",
     "secrets": {},
     "version": "bb82979a6fa91bff3a60cd9384c687ef23448241",
     "hostname": "idp-e2e-api-y8ldqy.staging.idp.localhost",
