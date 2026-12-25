@@ -1,7 +1,7 @@
 {
   "service": "idp-e2e-api-y8ldqy",
   "environment": "dev",
-  "deployment": "01a2ae0b-1e7c-77bf-ae5e-c24dd0eb9701",
+  "deployment": "01a2ae14-d30b-7546-a35f-d683c05c4ce3",
   "action": "deploy",
   "chart": "b70eabe9de81a1a81f6c057ae92baab7d45b7d0a",
   "values": {
@@ -22,11 +22,11 @@
         50
       ]
     },
-    "release": "01a2ae0b-1e7c-77bf-ae5e-c24dd0eb9701",
+    "release": "01a2ae14-d30b-7546-a35f-d683c05c4ce3",
     "secrets": {},
     "version": "bb82979a6fa91bff3a60cd9384c687ef23448241",
     "hostname": "idp-e2e-api-y8ldqy.dev.idp.localhost",
-    "replicas": 1,
+    "replicas": 2,
     "strategy": "canary",
     "workload": "web",
     "resources": {
