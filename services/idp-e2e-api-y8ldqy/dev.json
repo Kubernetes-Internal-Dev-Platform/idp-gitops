@@ -1,8 +1,8 @@
 {
   "service": "idp-e2e-api-y8ldqy",
   "environment": "dev",
-  "deployment": "01a2ae24-e53c-77e6-af91-b6dadd856a87",
-  "action": "rollback",
+  "deployment": "01a2ae28-4120-7395-888b-7391c80d9907",
+  "action": "deploy",
   "chart": "b70eabe9de81a1a81f6c057ae92baab7d45b7d0a",
   "values": {
     "env": {
@@ -22,7 +22,7 @@
         50
       ]
     },
-    "release": "01a2ae22-260c-76ef-b6bf-a4780eb6e822",
+    "release": "01a2ae28-4120-7395-888b-7391c80d9907",
     "secrets": {},
     "version": "bb82979a6fa91bff3a60cd9384c687ef23448241",
     "hostname": "idp-e2e-api-y8ldqy.dev.idp.localhost",
