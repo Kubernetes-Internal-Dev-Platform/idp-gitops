@@ -1,12 +1,12 @@
 {
   "service": "idp-e2e-api-y8ldqy",
   "environment": "dev",
-  "deployment": "01a2adc4-89d8-7371-9bf1-e74a71223b0b",
+  "deployment": "01a2adc6-bc72-7661-bb99-b1d3166d006d",
   "action": "deploy",
   "chart": "5f739e4ca3862d25447597455ffa995726d0fb8d",
   "values": {
     "env": {
-      "RUN": "1798211668271122200"
+      "RUN": "1798211812367136200"
     },
     "gate": {
       "maxErrorRate": 0.01,
@@ -22,7 +22,7 @@
         50
       ]
     },
-    "release": "01a2adc4-89d8-7371-9bf1-e74a71223b0b",
+    "release": "01a2adc6-bc72-7661-bb99-b1d3166d006d",
     "secrets": {},
     "version": "bb82979a6fa91bff3a60cd9384c687ef23448241",
     "hostname": "idp-e2e-api-y8ldqy.dev.idp.localhost",
