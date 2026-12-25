@@ -1,0 +1,24 @@
+{
+  "apiVersion": "policies.kyverno.io/v1",
+  "kind": "PolicyException",
+  "metadata": {
+    "name": "exception-01a2acfe-c200-7567-afd4-8b32eabed72b",
+    "namespace": "kyverno"
+  },
+  "spec": {
+    "policyRefs": [
+      {
+        "name": "require-probes",
+        "kind": "ValidatingPolicy"
+      }
+    ],
+    "matchConditions": [
+      {
+        "name": "one-place",
+        "expression": "object.metadata.namespace == 'demo-fastapi-868940-dev'"
+      }
+    ],
+    "expiresAt": "2026-12-26T11:38:26Z",
+    "reportResult": "skip"
+  }
+}
