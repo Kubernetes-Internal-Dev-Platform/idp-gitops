@@ -133,7 +133,8 @@
               "burn": "fast"
             },
             "annotations": {
-              "summary": "So many requests failed in the last 1h that the error budget is used up 14.4 times too fast"
+              "summary": "So many requests failed in the last 1h that the error budget is used up 14.4 times too fast",
+              "runbook": "docs/operations/incidents.md"
             }
           },
           {
@@ -148,7 +149,8 @@
               "burn": "medium"
             },
             "annotations": {
-              "summary": "So many requests failed in the last 6h that the error budget is used up 6 times too fast"
+              "summary": "So many requests failed in the last 6h that the error budget is used up 6 times too fast",
+              "runbook": "docs/operations/incidents.md"
             }
           },
           {
@@ -163,7 +165,8 @@
               "burn": "slow"
             },
             "annotations": {
-              "summary": "More requests failed over 3 days than the 99.5% objective allows"
+              "summary": "More requests failed over 3 days than the 99.5% objective allows",
+              "runbook": "docs/operations/incidents.md"
             }
           }
         ]
