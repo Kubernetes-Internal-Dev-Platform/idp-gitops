@@ -1,7 +1,7 @@
 {
   "service": "idp-e2e-api-y8ldqy",
   "environment": "dev",
-  "deployment": "01a2ae6c-dbf5-7306-83f3-71ec9b4f2c75",
+  "deployment": "01a2ae87-20e4-7243-82a8-e470ef5c630c",
   "action": "deploy",
   "chart": "b70eabe9de81a1a81f6c057ae92baab7d45b7d0a",
   "values": {
@@ -16,15 +16,15 @@
       "path": "/hello/idp",
       "expect": "200"
     },
-    "image": "ghcr.io/kubernetes-internal-dev-platform/idp-idp-e2e-api-y8ldqy@sha256:f1f770976785e29dfbaba750a45d56258f8c30dae0fb403e9b9d949419158e9c",
+    "image": "ghcr.io/kubernetes-internal-dev-platform/idp-idp-e2e-api-y8ldqy@sha256:386ec97315cb121ba7b3eb569892abd752ffdac390d2ae6c30415079235b1d3c",
     "canary": {
       "steps": [
         50
       ]
     },
-    "release": "01a2ae6c-dbf5-7306-83f3-71ec9b4f2c75",
+    "release": "01a2ae87-20e4-7243-82a8-e470ef5c630c",
     "secrets": {},
-    "version": "5e3f77a57ed6902ec63f919bcdb14e0e585e8a5b",
+    "version": "c19f7952cfb66abb7e436a3071288fa54778096a",
     "hostname": "idp-e2e-api-y8ldqy.dev.idp.localhost",
     "replicas": 1,
     "strategy": "canary",
