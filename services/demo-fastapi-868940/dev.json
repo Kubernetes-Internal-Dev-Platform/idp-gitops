@@ -1,7 +1,7 @@
 {
   "service": "demo-fastapi-868940",
   "environment": "dev",
-  "deployment": "01a2acfb-9ad3-75f8-b33f-e47956849c2b",
+  "deployment": "01a2ad11-265e-7050-806b-0db2a7e35799",
   "action": "deploy",
   "chart": "5f739e4ca3862d25447597455ffa995726d0fb8d",
   "values": {
@@ -22,10 +22,8 @@
         50
       ]
     },
-    "release": "01a2acfb-9ad3-75f8-b33f-e47956849c2b",
-    "secrets": {
-      "ROTATION_TEST": 5
-    },
+    "release": "01a2ad11-265e-7050-806b-0db2a7e35799",
+    "secrets": {},
     "version": "18128f270291ca6da527844c39b1372327697e6c",
     "hostname": "demo-fastapi-868940.dev.idp.localhost",
     "replicas": 1,
@@ -33,11 +31,11 @@
     "workload": "web",
     "resources": {
       "limits": {
-        "memory": "192Mi"
+        "memory": "88Mi"
       },
       "requests": {
         "cpu": "50m",
-        "memory": "96Mi"
+        "memory": "44Mi"
       }
     },
     "autoscaling": {
@@ -48,7 +46,7 @@
     },
     "deadlineSeconds": 30,
     "previousSecrets": {
-      "ROTATION_TEST": 3
+      "ROTATION_TEST": 5
     }
   }
 }
